@@ -1,0 +1,123 @@
+{
+    "default_width": 0,
+    "default_height": 0,
+    "space_h": 0,
+    "space_v": 0,
+    "flags": 0,
+    "overlay_width": 1940,
+    "overlay_height": 355,
+    "elements": [
+        {
+            "type": 1,
+            "pos": [
+                0,
+                0
+            ],
+            "id": "keyboard button0",
+            "z_level": 0,
+            "mapping": [
+                1,
+                1,
+                278,
+                119
+            ],
+            "code": 15
+        },
+        {
+            "type": 1,
+            "pos": [
+                0,
+                118
+            ],
+            "id": "keyboard button1",
+            "z_level": 0,
+            "mapping": [
+                1,
+                245,
+                278,
+                119
+            ],
+            "code": 42
+        },
+        {
+            "type": 1,
+            "pos": [
+                0,
+                236
+            ],
+            "id": "keyboard button2",
+            "z_level": 0,
+            "mapping": [
+                1,
+                489,
+                278,
+                119
+            ],
+            "code": 29
+        },
+        {
+            "type": 1,
+            "pos": [
+                278,
+                236
+            ],
+            "id": "keyboard button3",
+            "z_level": 0,
+            "mapping": [
+                282,
+                489,
+                278,
+                119
+            ],
+            "code": 56
+        },
+        {
+            "type": 1,
+            "pos": [
+                555,
+                236
+            ],
+            "id": "keyboard button4",
+            "z_level": 0,
+            "mapping": [
+                563,
+                489,
+                1107,
+                119
+            ],
+            "code": 57
+        },
+        {
+            "type": 1,
+            "pos": [
+                1661,
+                236
+            ],
+            "id": "keyboard button5",
+            "z_level": 0,
+            "mapping": [
+                1673,
+                489,
+                278,
+                119
+            ],
+            "code": 28
+        },
+        {
+            "type": 1,
+            "pos": [
+                1662,
+                118
+            ],
+            "id": "keyboard button6",
+            "z_level": 0,
+            "mapping": [
+                1673,
+                245,
+                278,
+                119
+            ],
+            "code": 3667
+        }
+    ]
+}
